@@ -1,4 +1,4 @@
-#Welcome to the RichCanvas wiki!
+# Welcome to the RichCanvas wiki!
 
 ### Table of contents
 - [ItemsControl Overview](ItemsControl-Overview)
