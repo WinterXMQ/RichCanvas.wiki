@@ -18,4 +18,13 @@ Install-Package RichCanvas
 
 ### Quick start
 
+Decalre the namespace: ```clr-namespace:RichCanvas;assembly=RichCanvas```
+
+Use the following XAML:
+```xml
+<richcanvas:RichItemsControl></richcanvas:RichItemsControl>
+```
+
+Now you have a canvas with panning, zooming, scrolling and selecting.
+
 ### Common XAML structure for MVVM:
