@@ -7,3 +7,5 @@
 * [Selecting items](#selecting)
 * [Snapping to grid](#snapping)
 * [Commands](#commands)
+
+## Panning
