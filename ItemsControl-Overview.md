@@ -26,3 +26,6 @@ Default values:
 * ```AutoPanningTickRate```: 1 millisecond
 
 ## Zooming
+
+Zooming is done by pressing ```CTRL +``` to zoom in or ```CTRL -``` to zoom out and can be disabled by setting the ```DisableZoom``` dependency property to ```true```. 
+> Note: It can be programmatically changed by setting the ```Scale``` dependency property to a value between ```MinScale``` and ```MaxScale```.
