@@ -10,10 +10,10 @@
 ![C#](https://img.shields.io/static/v1?label=%20&message=8.0&color=239120&style=for-the-badge&logo=c-sharp)
 
 ### Install Nodify from Nuget
-[![Download Package](https://img.shields.io/nuget/v/Nodify?label=Download&logo=nuget&style=for-the-badge)](https://www.nuget.org/packages/Nodify/)
+[![Download Package](https://img.shields.io/nuget/v/Nodify?label=Download&logo=nuget&style=for-the-badge)](https://www.nuget.org/packages/RichCanvas/)
 
 ```xml
-Install-Package Nodify
+Install-Package RichCanvas
 ```
 
 ### Quick start
