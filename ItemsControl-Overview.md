@@ -27,5 +27,35 @@ Default values:
 
 ## Zooming
 
-Zooming is done by pressing ```CTRL +``` to zoom in or ```CTRL -``` to zoom out and can be disabled by setting the ```DisableZoom``` dependency property to ```true```. 
+Zooming is done by pressing ```CTRL +``` to zoom in or ```CTRL -``` to zoom out and mouse wheel, it can be disabled by setting the ```DisableZoom``` dependency property to ```true```. 
 > Note: It can be programmatically changed by setting the ```Scale``` dependency property to a value between ```MinScale``` and ```MaxScale```.
+
+Default values:
+* ```Scale```: 1
+* ```MinScale```: 0.1
+* ```MaxScale```: 2
+
+## Scrolling
+
+Scrolling works as for the usual ```ScrollViewer```, but the scrollbars appear only when any element has left the ```Viewport```.
+> Note: Actions like Pan, Zoom or Move influences Scrolling.
+
+It can be customized by setting ```ScrollFactor``` dependency property which tells how fast the moving of viewport and ```ScrollBar``` is done.
+It can be disabled by setting ```DisableScroll``` dependency property to ```true```.
+
+Default values:
+* ```ScrollFactor```: 10
+
+## Selecting
+
+Selecting items is done by holding the left mouse button and moving the mouse. When a selection operation is in progress, the ```IsSelecting``` dependency property is set to ```true``` and the ```SelectionRectangle``` dependency property is updated with each move.
+> Note: ```SelectedItems``` dependency property holds the currently selected items.
+
+## Snapping
+
+When ```EnableGrid``` and ```EnableSnapping``` are set to ```true``` after drawing or moving an element on canvas it will be snapped relative to the position of the selected item.
+
+Default values:
+* ```GridSpacing```: 10
+* ```EnableGrid```: false
+* ```EnableSnapping```: false
