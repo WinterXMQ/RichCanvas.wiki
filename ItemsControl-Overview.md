@@ -30,6 +30,8 @@ Default values:
 Zooming is done by pressing ```CTRL +``` to zoom in or ```CTRL -``` to zoom out and mouse wheel, it can be disabled by setting the ```DisableZoom``` dependency property to ```true```. 
 > Note: It can be programmatically changed by setting the ```Scale``` dependency property to a value between ```MinScale``` and ```MaxScale```.
 
+By setting the ```ZoomKey``` dependency property the default key for zooming action is overwritten.
+
 Default values:
 * ```Scale```: 1
 * ```MinScale```: 0.1
