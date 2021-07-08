@@ -9,7 +9,7 @@
 ![.NET](https://img.shields.io/static/v1?label=%20&message=Core%203.1&color=5C2D91&style=for-the-badge&logo=.net)
 ![C#](https://img.shields.io/static/v1?label=%20&message=8.0&color=239120&style=for-the-badge&logo=c-sharp)
 
-### Install Nodify from Nuget
+### Install RichCanvas from Nuget
 [![Download Package](https://img.shields.io/nuget/v/RichCanvas?label=Download&logo=nuget&style=for-the-badge)](https://www.nuget.org/packages/RichCanvas/)
 
 ```xml
