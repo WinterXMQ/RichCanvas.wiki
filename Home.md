@@ -34,14 +34,16 @@ Now you have a canvas with panning, zooming, scrolling and selecting.
 
     <richCanvas:RichItemsControl.Resources>
         <DataTemplate DataType="{x:Type vm:Rectangle}">
-          <Rectangle Fill="Red"
-                     Width="{Binding Width}"
-                     Height="{Binding Height}"></Rectangle>
+          <Rectangle Fill="Red"></Rectangle>
         </DataTemplate>
     </richCanvas:RichItemsControl.Resources>
 
     <richCanvas:RichItemsControl.ItemContainerStyle>
         <Style TargetType="richCanvas:RichItemContainer">
+            <Setter Property="Top"
+                    Value="{Binding Top, Mode=TwoWay}" />
+            <Setter Property="Left"
+                    Value="{Binding Left, Mode=TwoWay}" />
             <Setter Property="Width"
                     Value="{Binding Width, Mode=TwoWay}" />
             <Setter Property="Height"
