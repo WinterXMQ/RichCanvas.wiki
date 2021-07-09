@@ -3,6 +3,7 @@
 ### Table of contents
 - [ItemsControl Overview](ItemsControl-Overview)
 - [ItemContainer overview](ItemContainer-Overview)
+- [Performance](Performance)
 
 ### Requirements
 ![IDE](https://img.shields.io/static/v1?label=%20&message=VS%202019&color=informational&style=for-the-badge&logo=visual-studio)
