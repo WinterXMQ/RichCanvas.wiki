@@ -67,7 +67,9 @@ Default values:
 You can customize different parts of the library by setting those dependency properties:
 
 ```GridStyle``` - change the style of the background grid
+
 Data Type: ```Drawing```
+
 Default value:
 ```xml
 <GeometryDrawing x:Key="GridStyle"
@@ -76,7 +78,9 @@ Default value:
 ```
 
 ```SelectionRectangleStyle``` - change the style of selection rectangle used when Selecting
+
 Data Type: ```Style```
+
 Default value:
 ```xml
 <Style x:Key="SelectionRectangleStyle"
