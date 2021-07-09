@@ -49,5 +49,5 @@ Now you have a canvas with panning, zooming, scrolling and selecting.
                 </Style>
             </richCanvas:RichItemsControl.ItemContainerStyle>
 
-        </richCanvas:RichItemsControl>
+</richCanvas:RichItemsControl>
 ```
