@@ -6,7 +6,7 @@
 * [Scrolling](#scrolling)
 * [Selecting items](#selecting)
 * [Snapping to grid](#snapping)
-* [Commands](#commands)
+* [Customize](#customize)
 
 ## Panning
 
@@ -61,3 +61,35 @@ Default values:
 * ```GridSpacing```: 10
 * ```EnableGrid```: false
 * ```EnableSnapping```: false
+
+## Customize
+
+You can customize different parts of the library by setting those dependency properties:
+
+```GridStyle``` - change the style of the background grid
+Data Type: ```Drawing```
+Default value:
+```xml
+<GeometryDrawing x:Key="GridStyle"
+                 Geometry="M0,0 L0,1 0.03,1 0.03,0.03 1,0.03 1,0 Z"
+                 Brush="Red" />
+```
+
+```SelectionRectangleStyle``` - change the style of selection rectangle used when Selecting
+Data Type: ```Style```
+Default value:
+```xml
+<Style x:Key="SelectionRectangleStyle"
+       TargetType="Rectangle">
+        <Setter Property="Stroke"
+                Value="DodgerBlue" />
+        <Setter Property="StrokeThickness"
+                Value="1" />
+        <Setter Property="Fill">
+            <Setter.Value>
+                <SolidColorBrush Opacity="0.1"
+                                 Color="DodgerBlue" />
+            </Setter.Value>
+        </Setter>
+</Style>
+```
