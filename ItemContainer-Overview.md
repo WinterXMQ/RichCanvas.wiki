@@ -1,0 +1,25 @@
+# Overview
+
+## Table of contents
+* [Selecting](#selecting)
+* [Moving](#moving)
+
+## Selecting
+
+Selecting an ```ItemContainer``` is done by releasing the left mouse button over the bounding box of the drawn element.
+>Note: A container can be selected programmatically by setting the IsSelected dependency property to true. Selecting this way will not take the bounding box into consideration.
+
+An ItemContainer can only be selected if the ```IsSelectable``` dependency property is ```true```.
+
+Currently selection is in real-time, which means that while moving the mouse over items and selecting, the selection is **cleared** and items that intersect with the ```SelectionRectangle``` are added to ```SelectedItems```.
+
+Default values:
+- ```IsSelectable```: true
+- ```IsSelected```: false
+
+## Moving
+
+A dragging operation can be started by holding the left mouse button on an ```ItemContainer``` and moving the mouse. An ```ItemContainer``` can be dragged only if its ```IsDraggable``` dependency property is set to true.
+>Note: ItemContainers can be programmatically moved by setting their ```Top``` and ```Left``` dependency properties.
+
+If multiple items are selected, dragging one will move all selected items.
