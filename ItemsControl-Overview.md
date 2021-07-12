@@ -1,12 +1,22 @@
 # Overview
 
 ## Table of contents
+* [Drawing](#drawing)
 * [Panning](#panning)
 * [Zooming](#zooming)
 * [Scrolling](#scrolling)
 * [Selecting items](#selecting)
 * [Snapping to grid](#snapping)
 * [Customize](#customize)
+
+## Drawing
+
+As the canvas is the ```ItemsHost``` of ```RichItemsControl```, items can be drawn by adding them to the ```ItemsSource```.
+
+Whenever an item is added to the ```ItemsSource```:
+- if the ```Height``` and ```Width``` is set, then the item directly drawn at the specified position;
+- if the ```Height``` or ```Width``` is not set, then you can click and hold the left mouse button to draw the added item;
+> Note: If you add multiple items once the same behavior applies, and you can draw them one by one in the case where the ```Height``` and ```Width``` is not set.
 
 ## Panning
 
@@ -32,6 +42,8 @@ Zooming is done by pressing ```CTRL +``` to zoom in or ```CTRL -``` to zoom out 
 
 By setting the ```ZoomKey``` dependency property the default key for zooming action is overwritten.
 
+While zooming the ```Zooming``` routed event is raised.
+
 Default values:
 * ```Scale```: 1
 * ```MinScale```: 0.1
@@ -44,6 +56,8 @@ Scrolling works as for the usual ```ScrollViewer```, but the scrollbars appear o
 
 It can be customized by setting ```ScrollFactor``` dependency property which tells how fast the moving of viewport and ```ScrollBar``` is done.
 It can be disabled by setting ```DisableScroll``` dependency property to ```true```.
+
+While scrolling or doing any other action that modifies the ```Viewport``` will raise the ```Scrolling``` routed event.
 
 Default values:
 * ```ScrollFactor```: 10
