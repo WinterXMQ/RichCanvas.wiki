@@ -17,6 +17,9 @@
 Install-Package RichCanvas
 ```
 
+### Application example
+- [Demo](https://github.com/mircea21S/RichCanvas/tree/main/RichCanvasDemo)
+
 ### Quick start
 
 Decalre the namespace: ```clr-namespace:RichCanvas;assembly=RichCanvas```
