@@ -4,7 +4,7 @@ RichCanvas is optimized for interaction with hundreds of elements.
 
 In the [Demo](https://github.com/mircea21S/RichCanvas/tree/main/RichCanvasDemo) example app, this is how interacting with 1000 elements feels:
 
-![DEMO](https://github.com/mircea21S/RichCanvas/blob/main/DemoAnimation.gif)
+![DEMO](https://i.imgur.com/mFEsPIz.gif)
 
 ## Table of contents
 * [Caching Mode](#caching)
