@@ -67,6 +67,9 @@ Default values:
 Selecting items is done by holding the left mouse button and moving the mouse. When a selection operation is in progress, the ```IsSelecting``` dependency property is set to ```true``` and the ```SelectionRectangle``` dependency property is updated with each move.
 > Note: ```SelectedItems``` dependency property holds the currently selected items.
 
+Default values:
+* ```RealTimeSelectionEnabled```: false
+
 ## Snapping
 
 When ```EnableGrid``` and ```EnableSnapping``` are set to ```true``` after drawing or moving an element on canvas it will be snapped relative to the position of the selected item.
