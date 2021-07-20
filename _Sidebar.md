@@ -7,4 +7,4 @@
 ### [Performance](Performance)
 
 ### [API](API)
-- # [RichItemsControl](RichItemsControl)
+- #### [RichItemsControl](RichItemsControl)
