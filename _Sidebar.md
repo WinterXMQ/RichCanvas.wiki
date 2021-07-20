@@ -1,10 +1,10 @@
-# [Home](Home)
+### [Home](Home)
 
-# [ItemsControl Overview](ItemsControl-Overview)
+### [ItemsControl Overview](ItemsControl-Overview)
 
-# [ItemContainer overview](ItemContainer-Overview)
+### [ItemContainer overview](ItemContainer-Overview)
 
-# [Performance](Performance)
+### [Performance](Performance)
 
-# [API](API)
+### [API](API)
 - [RichItemsControl](RichItemsControl)
