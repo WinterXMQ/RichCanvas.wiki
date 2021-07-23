@@ -18,7 +18,7 @@ In order to optimize rendering you can set the ```DisableCache``` dependency pro
 
 ## Selection
 
-By default RichCanvas has ```RealTimeSelectionEnabled``` set to ```false```, this means that when a selection action is in progress the selected items will appear and the ```IsSelected``` property is set to ```true``` when the selection is finished(left mouse button released).
+By default RichCanvas has ```RealTimeSelectionEnabled``` set to ```false```, this means that when a selection action is in progress the selected items will appear when the selection is finished(left mouse button released).
 >Note: Performance boost when thousands of elements are rendered.
 
 If you want to have "real-time" highlighting and also having the element in ```SelectedItems``` when Selection is happening, set the ```RealTimeSelectionEnabled``` to ```true```.
