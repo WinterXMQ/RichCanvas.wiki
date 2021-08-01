@@ -14,9 +14,9 @@
 As the canvas is the ```ItemsHost``` of ```RichItemsControl```, items can be drawn by adding them to the ```ItemsSource```.
 
 Whenever an item is added to the ```ItemsSource```:
-- if the ```Height``` and ```Width``` is set, then the item directly drawn at the specified position;
+- if the ```Height``` and ```Width``` are set, then the item is directly drawn at the specified position(```Top``` and ```Left``` properties);
 - if the ```Height``` or ```Width``` is not set, then you can click and hold the left mouse button to draw the added item;
-> Note: If you add multiple items once the same behavior applies, and you can draw them one by one in the case where the ```Height``` and ```Width``` is not set.
+> Note: If you add multiple items once the same behavior applies, and you can draw them one by one for those with the ```Height``` and ```Width``` not set.
 
 ## Panning
 
@@ -57,7 +57,7 @@ Scrolling works as for the usual ```ScrollViewer```, but the scrollbars appear o
 It can be customized by setting ```ScrollFactor``` dependency property which tells how fast the moving of viewport and ```ScrollBar``` is done.
 It can be disabled by setting ```DisableScroll``` dependency property to ```true```.
 
-While scrolling or doing any other action that modifies the ```Viewport``` will raise the ```Scrolling``` routed event.
+While scrolling or doing any other action that modifies the ```Viewport``` the ```Scrolling``` routed event will be raised.
 
 Default values:
 * ```ScrollFactor```: 10
@@ -69,6 +69,8 @@ Selecting items is done by holding the left mouse button and moving the mouse. W
 
 Default values:
 * ```RealTimeSelectionEnabled```: false
+
+> Note: See also [Performance](https://github.com/mircea21S/RichCanvas/wiki/Performance) page.
 
 ## Snapping
 
