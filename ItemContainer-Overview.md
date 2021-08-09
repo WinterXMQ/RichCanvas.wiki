@@ -6,7 +6,7 @@
 
 ## Overview
 
-RichItemContainer represents the *'BoundingBox'* of any element rendered inside it's ```ContentPresenter```.
+RichItemContainer represents the **'BoundingBox'** of any element rendered inside it's ```ContentPresenter```.
 
 ```Top``` and ```Left``` properties of RichItemContainer are relative to the ```Canvas``` and will be always in the TopLeft corner, no matter which transformation is applied on the container or child.
 
@@ -15,7 +15,7 @@ All the ```DependencyProperty```s can be found in the [API Reference](https://gi
 
 ## Transform
 
-By default any RichItemContainer has a ```TransformGroup``` which containes ```ScaleTransform``` and ```TranslateTransform``` in this order. *Without those 2 transforms the container can't be `flipped` while drawing and can't be moved*.
+By default any RichItemContainer has a ```TransformGroup``` which contains ```ScaleTransform``` and ```TranslateTransform``` in this **order**. **Without those 2 transforms the container can't be `flipped` while drawing and can't be moved**.
 
 ## Selecting
 
