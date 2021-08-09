@@ -35,6 +35,8 @@ By default any RichItemContainer has a ```TransformGroup``` which contains ```Sc
 </Rectangle.Style>
 ```
 
+>Important: When overwriting the ```RenderTransform``` if ```ScaleTransform``` and/or ```TranslateTransform``` aren't provided may result in loss of functionalities like **Move** or **Scale**(while drawing).
+
 ## Selecting
 
 Selecting an ```ItemContainer``` is done by releasing the left mouse button over the bounding box of the drawn element.
