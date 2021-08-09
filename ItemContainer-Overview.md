@@ -19,7 +19,7 @@ By default any RichItemContainer has a ```TransformGroup``` which contains ```Sc
 
 **The only way to overwrite the ```RenderTransform``` property of ```RichItemContainer``` is by using the ```AttachedProperty``` ```ApplyTransform```.**
 
-`xml
+```xml
 <Rectangle.Style>
  <Style>
   <Setter Property="richCanvas:RichItemContainer.ApplyTransform">
@@ -33,7 +33,7 @@ By default any RichItemContainer has a ```TransformGroup``` which contains ```Sc
   </Setter>
  </Style>
 </Rectangle.Style>
-`
+```
 
 ## Selecting
 
