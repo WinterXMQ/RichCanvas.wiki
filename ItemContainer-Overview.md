@@ -10,7 +10,7 @@ RichItemContainer represents the **'BoundingBox'** of any element rendered insid
 
 ```Top``` and ```Left``` properties of RichItemContainer are relative to the ```Canvas``` and will be always in the TopLeft corner, no matter which transformation is applied on the container or child.
 
-[Imgur](https://i.imgur.com/5DFo3xo.png)
+![https://i.imgur.com/5DFo3xo.png](Corner)
 
 All the ```DependencyProperty```s can be found in the [API Reference](https://github.com/mircea21S/RichCanvas/wiki/API).
 
