@@ -15,7 +15,7 @@ All the ```DependencyProperty```s can be found in the [API Reference](https://gi
 
 ## Transform
 
-By default any RichItemContainer has a ```TransformGroup``` which contains ```ScaleTransform``` and ```TranslateTransform``` in this **order**. **Without those 2 transforms the container can't be `flipped` while drawing and can't be moved**.
+By default any RichItemContainer has a ```TransformGroup``` which contains ```ScaleTransform``` and ```TranslateTransform``` in this **order**. **Without those 2 transforms the container can't be *flipped* while drawing and can't be moved**.
 
 ## Selecting
 
