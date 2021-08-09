@@ -17,6 +17,24 @@ All the ```DependencyProperty```s can be found in the [API Reference](https://gi
 
 By default any RichItemContainer has a ```TransformGroup``` which contains ```ScaleTransform``` and ```TranslateTransform``` in this **order**. **Without those 2 transforms the container can't be *flipped* while drawing and can't be moved**.
 
+**The only way to overwrite the ```RenderTransform``` property of ```RichItemContainer``` is by using the ```AttachedProperty``` ```ApplyTransform```.**
+
+`xml
+<Rectangle.Style>
+ <Style>
+  <Setter Property="richCanvas:RichItemContainer.ApplyTransform">
+   <Setter.Value>
+    <TransformGroup>
+     <ScaleTransform></ScaleTransform>
+     <TranslateTransform></TranslateTransform>
+     <RotateTransform Angle="30"></RotateTransform>
+    </TransformGroup>
+   </Setter.Value>
+  </Setter>
+ </Style>
+</Rectangle.Style>
+`
+
 ## Selecting
 
 Selecting an ```ItemContainer``` is done by releasing the left mouse button over the bounding box of the drawn element.
@@ -36,3 +54,4 @@ A dragging operation can be started by holding the left mouse button on an ```It
 >Note: ItemContainers can be programmatically moved by setting their ```Top``` and ```Left``` dependency properties.
 
 If multiple items are selected, dragging one will move all selected items.
+***
