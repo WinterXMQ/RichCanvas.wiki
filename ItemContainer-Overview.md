@@ -12,6 +12,8 @@ RichItemContainer represents the **'BoundingBox'** of any element rendered insid
 
 ![Corner](https://i.imgur.com/5DFo3xo.png)
 
+In the image the ```TopLeft``` corner is the red rectangle and as we can see it has a ```ScaleTransform``` applied.
+
 All the ```DependencyProperty```s can be found in the [API Reference](https://github.com/mircea21S/RichCanvas/wiki/API).
 
 
