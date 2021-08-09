@@ -21,7 +21,7 @@ All the ```DependencyProperty```s can be found in the [API Reference](https://gi
 
 By default any RichItemContainer has a ```TransformGroup``` which contains ```ScaleTransform``` and ```TranslateTransform``` in this **order**. **Without those 2 transforms the container can't be *flipped* while drawing and can't be moved**.
 
->Note: Scale Transform can be modified by setting the dependency property ```Scale```.
+>Note: Scale Transform can be modified by setting the dependency property ```Scale```. Also used to check the current **Scale** to determine correct corners or a needed direction or to invert scale on ```Adorner```s for example ([Adorner Usage](https://github.com/mircea21S/RichCanvas/tree/main/RichCanvasDemo) here you can check how I implemented Adorners for resize)
 
 **The only way to overwrite the ```RenderTransform``` property of ```RichItemContainer``` is by using the ```AttachedProperty``` ```ApplyTransform```.**
 
