@@ -7,6 +7,7 @@
 ## Overview
 
 RichItemContainer represents the *'BoundingBox'* of any element rendered inside it's ```ContentPresenter```.
+
 ```Top``` and ```Left``` properties of RichItemContainer are relative to the ```Canvas``` and will be always in the TopLeft corner, no matter which transformation is applied on the container or child.
 
 
