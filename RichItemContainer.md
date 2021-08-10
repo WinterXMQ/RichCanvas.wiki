@@ -20,6 +20,15 @@ public RichItemContainer();
 ```  
 ## Fields  
   
+### ApplyTransformProperty  
+  
+```csharp  
+public static DependencyProperty ApplyTransformProperty;  
+```  
+**Field Value**  
+  
+[DependencyProperty](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.DependencyProperty)  
+  
 ### IsDraggableProperty  
   
 ```csharp  
@@ -51,6 +60,15 @@ public static DependencyProperty IsSelectedProperty;
   
 ```csharp  
 public static DependencyProperty LeftProperty;  
+```  
+**Field Value**  
+  
+[DependencyProperty](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.DependencyProperty)  
+  
+### ScaleProperty  
+  
+```csharp  
+public static DependencyProperty ScaleProperty;  
 ```  
 **Field Value**  
   
@@ -96,7 +114,7 @@ public static RoutedEvent UnselectedEvent;
   
 ### Host  
   
-The NodifyEditor that owns this ItemContainer.  
+The [RichItemsControl](RichItemsControl) that owns this ItemContainer.  
   
 ```csharp  
 public RichItemsControl Host { get; set; }  
@@ -152,9 +170,20 @@ public double Left { get; set; }
   
 [Double](https://docs.microsoft.com/en-us/dotnet/api/System.Double)  
   
+### Scale  
+  
+Gets this [RichItemContainer](RichItemContainer) ScaleTransform in order to get direction.  
+  
+```csharp  
+public Point Scale { get; set; }  
+```  
+**Property Value**  
+  
+[Point](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Point)  
+  
 ### ShouldBringIntoView  
   
-Gets or sets whethere this [RichItemContainer](RichItemContainer) should be centered inside [RichItemsControl.ScrollContainer](RichItemsControl#scrollcontainer) viewport  
+Gets or sets whether this [RichItemContainer](RichItemContainer) should be centered inside [RichItemsControl.ScrollContainer](RichItemsControl#scrollcontainer) viewport  
   
 ```csharp  
 public bool ShouldBringIntoView { get; set; }  
@@ -176,6 +205,19 @@ public double Top { get; set; }
   
 ## Methods  
   
+### GetApplyTransform(UIElement)  
+  
+```csharp  
+public static Transform GetApplyTransform(UIElement element);  
+```  
+**Parameters**  
+  
+`element` [UIElement](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.UIElement)  
+  
+**Returns**  
+  
+[Transform](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Media.Transform)  
+  
 ### OnMouseEnter(MouseEventArgs)  
   
 ```csharp  
@@ -193,4 +235,15 @@ protected override void OnMouseLeave(MouseEventArgs e);
 **Parameters**  
   
 `e` [MouseEventArgs](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Input.MouseEventArgs)  
+  
+### SetApplyTransform(UIElement, Transform)  
+  
+```csharp  
+public static void SetApplyTransform(UIElement element, Transform value);  
+```  
+**Parameters**  
+  
+`element` [UIElement](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.UIElement)  
+  
+`value` [Transform](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Media.Transform)  
   
