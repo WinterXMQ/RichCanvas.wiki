@@ -8,7 +8,7 @@
   
 **References:** [RichItemContainer](RichItemContainer), [RichCanvas](RichCanvas)  
   
-ItemsControl hosting [RichCanvas](RichCanvas).
+ItemsControl hosting [RichCanvas](RichCanvas)  
   
 ```csharp  
 public class RichItemsControl : MultiSelector  
@@ -693,12 +693,12 @@ protected override void OnPreviewMouseMove(MouseEventArgs e);
   
 `e` [MouseEventArgs](https://docs.microsoft.com/en-us/dotnet/api/System.Windows.Input.MouseEventArgs)  
   
-### Select()  
+### SelectBySelectionRectangle()  
   
 Selects all elements inside [RichItemsControl.SelectionRectangle](RichItemsControl#selectionrectangle)  
   
 ```csharp  
-public void Select();  
+public void SelectBySelectionRectangle();  
 ```  
 ## Events  
   
