@@ -29,7 +29,7 @@ Use the following XAML:
 <richcanvas:RichItemsControl></richcanvas:RichItemsControl>
 ```
 
-Now you have a canvas with panning, zooming, scrolling and selecting.
+Now you have a canvas with panning(平移), zooming(放缩), scrolling(滚动) and selecting(选择).
 
 ### Common XAML structure for MVVM:
 
